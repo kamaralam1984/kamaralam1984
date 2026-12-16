@@ -172,6 +172,88 @@ def divider(p):
 '''
 
 
+
+# ── static architecture diagram (replaces the mermaid block: no iframe / no JavaScript, loads instantly) ──
+def arch(p):
+    def box(x, y, w, h, label, sub="", rx=8, stroke=None):
+        st = stroke or p["g2"]
+        t = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{p["card"]}" stroke="{st}" stroke-width="1.6"/>'
+             f'<text x="{x + w/2}" y="{y + h/2 + (0 if sub else 5)}" text-anchor="middle" class="b">{label}</text>')
+        if sub:
+            t += f'<text x="{x + w/2}" y="{y + h/2 + 17}" text-anchor="middle" class="s">{sub}</text>'
+        return t
+    def flow(d, dash=True):
+        cls = "f" if dash else "f2"
+        return f'<path d="{d}" class="{cls}" marker-end="url(#ar)"/>'
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Users → Cloudflare edge → reverse proxies → Next.js apps, FastAPI/NestJS APIs, Docker services → Postgres, MongoDB, SQLite, Redis. GitHub main auto-deploys with health check and rollback. Uptime monitor sends alerts to phone.">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="{p["g1"]}"/></marker></defs>
+  <style>.b{{font:700 14px {FONT};fill:{p["text"]}}}.s{{font:500 11.5px {MONO};fill:{p["mono"]}}}
+    .f{{fill:none;stroke:{p["g1"]};stroke-width:1.8;stroke-dasharray:6 6;animation:run 1.2s linear infinite}}
+    .f2{{fill:none;stroke:{p["mono"]};stroke-width:1.5;stroke-dasharray:2 5}}
+    @keyframes run{{to{{stroke-dashoffset:-24}}}}</style>
+  <rect width="900" height="300" rx="14" fill="{p["bg1"]}"/>
+  {box(20, 40, 110, 44, "Users", rx=22)}
+  {box(170, 30, 150, 64, "Cloudflare edge", "tunnels · TLS")}
+  {box(360, 110, 150, 64, "Reverse proxies", "per-app routing")}
+  {box(560, 30, 150, 44, "Next.js apps")}
+  {box(560, 120, 150, 44, "FastAPI / NestJS")}
+  {box(560, 210, 150, 44, "Docker services")}
+  {box(750, 95, 130, 90, "Databases", "Postgres · Mongo", rx=14)}
+  <text x="815" y="170" text-anchor="middle" class="s">SQLite · Redis</text>
+  {box(20, 140, 150, 44, "GitHub main", stroke=p["ok"])}
+  {box(20, 225, 150, 44, "Uptime monitor", stroke=p["ok"])}
+  {box(360, 225, 150, 44, "Phone alerts", rx=22, stroke=p["ok"])}
+  {flow("M130,62 L166,62")}
+  {flow("M320,62 C340,62 345,142 356,142")}
+  {flow("M510,142 C535,142 535,52 556,52")}
+  {flow("M510,142 L556,142")}
+  {flow("M510,142 C535,142 535,232 556,232")}
+  {flow("M710,52 C730,52 730,120 746,120")}
+  {flow("M710,142 L746,142")}
+  {flow("M710,232 C730,232 730,165 746,165")}
+  {flow("M170,162 L356,150")}
+  <text x="250" y="144" text-anchor="middle" class="s">deploy · check · rollback</text>
+  {flow("M170,247 L356,247", dash=False)}
+  <text x="263" y="240" text-anchor="middle" class="s">alerts</text>
+</svg>
+'''
+
+
+# ── AI stack (one image instead of ten badge requests) ────────────────────────
+AI_STACK = [("Google Gemini", "#8E75B2"), ("Claude", "#D97757"), ("Groq", "#F55036"), ("Mistral AI", "#FA520F"),
+            ("DeepSeek", "#4D6BFE"), ("OpenRouter", "#6566F1"), ("Deepgram", "#0FAF6E"), ("AssemblyAI", "#2545D3"),
+            ("Piper TTS", "#334155"), ("Web Speech API", "#4285F4")]
+
+
+def aistack(p):
+    pills, x, y = [], 0, 0
+    for name, col in AI_STACK:
+        w = 22 + len(name) * 8.2
+        if x + w > 900:
+            x, y = 0, y + 38
+        pills.append(f'<g transform="translate({x:.0f},{y})"><rect width="{w:.0f}" height="30" rx="15" fill="{col}"/>'
+                     f'<text x="{w/2:.0f}" y="20" text-anchor="middle" class="p">{name}</text></g>')
+        x += w + 10
+    h = y + 30
+    total_w = 900
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{h}" viewBox="0 0 {total_w} {h}" role="img" '
+            f'aria-label="AI stack: {", ".join(n for n, _ in AI_STACK)}"><style>.p{{font:700 13px {FONT};fill:#fff}}</style>'
+            + "".join(pills) + "</svg>\n")
+
+
+# ── showcase button (one local image instead of a remote badge) ───────────────
+def button(p):
+    ink, sub = ("#141824", "#3A2A08") if p is PAL["dark"] else ("#FFFFFF", "#FFF4D6")
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="52" viewBox="0 0 520 52" role="img" aria-label="View live projects showcase: 18 live AI and SaaS sites, 5 themes">
+  <defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="{p["g2"]}"/><stop offset=".45" stop-color="{p["g1"]}"/><stop offset=".5" stop-color="{p["shine"]}"/><stop offset=".55" stop-color="{p["g1"]}"/><stop offset="1" stop-color="{p["g2"]}"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-520 0;520 0" dur="3.5s" repeatCount="indefinite"/></linearGradient></defs>
+  <rect x="1" y="1" width="518" height="50" rx="25" fill="url(#gb)"/>
+  <text x="260" y="22" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="15" letter-spacing="1.5" fill="{ink}">🚀 VIEW LIVE PROJECTS SHOWCASE</text>
+  <text x="260" y="40" text-anchor="middle" font-family="{MONO}" font-weight="600" font-size="12" fill="{sub}">18 live AI &amp; SaaS sites · 5 themes</text>
+</svg>
+'''
+
 # ── rotating typed tagline ────────────────────────────────────────────────────
 def typing(p):
     n, per = len(TAGLINES), 4.0  # seconds per line
@@ -219,7 +301,8 @@ def ticker(p):
 here = os.path.dirname(os.path.abspath(__file__))
 for mode, pal in PAL.items():
     sfx = "" if mode == "dark" else "-light"
-    for base, fn in (("header", header), ("typing", typing), ("ticker", ticker), ("brand", brand), ("divider", divider)):
+    for base, fn in (("header", header), ("typing", typing), ("ticker", ticker), ("brand", brand), ("divider", divider),
+                     ("arch", arch), ("aistack", aistack), ("button", button)):
         with open(os.path.join(here, f"{base}{sfx}.svg"), "w") as f:
             f.write(fn(pal))
         print("wrote", f"{base}{sfx}.svg")

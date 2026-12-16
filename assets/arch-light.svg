@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Users → Cloudflare edge → reverse proxies → Next.js apps, FastAPI/NestJS APIs, Docker services → Postgres, MongoDB, SQLite, Redis. GitHub main auto-deploys with health check and rollback. Uptime monitor sends alerts to phone.">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B8862E"/></marker></defs>
+  <style>.b{font:700 14px 'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#141824}.s{font:500 11.5px 'SFMono-Regular',Menlo,Consolas,monospace;fill:#55627A}
+    .f{fill:none;stroke:#B8862E;stroke-width:1.8;stroke-dasharray:6 6;animation:run 1.2s linear infinite}
+    .f2{fill:none;stroke:#55627A;stroke-width:1.5;stroke-dasharray:2 5}
+    @keyframes run{to{stroke-dashoffset:-24}}</style>
+  <rect width="900" height="300" rx="14" fill="#FBF8F1"/>
+  <rect x="20" y="40" width="110" height="44" rx="22" fill="#FFFFFF" stroke="#8A6118" stroke-width="1.6"/><text x="75.0" y="67.0" text-anchor="middle" class="b">Users</text>
+  <rect x="170" y="30" width="150" height="64" rx="8" fill="#FFFFFF" stroke="#8A6118" stroke-width="1.6"/><text x="245.0" y="62.0" text-anchor="middle" class="b">Cloudflare edge</text><text x="245.0" y="79.0" text-anchor="middle" class="s">tunnels · TLS</text>
+  <rect x="360" y="110" width="150" height="64" rx="8" fill="#FFFFFF" stroke="#8A6118" stroke-width="1.6"/><text x="435.0" y="142.0" text-anchor="middle" class="b">Reverse proxies</text><text x="435.0" y="159.0" text-anchor="middle" class="s">per-app routing</text>
+  <rect x="560" y="30" width="150" height="44" rx="8" fill="#FFFFFF" stroke="#8A6118" stroke-width="1.6"/><text x="635.0" y="57.0" text-anchor="middle" class="b">Next.js apps</text>
+  <rect x="560" y="120" width="150" height="44" rx="8" fill="#FFFFFF" stroke="#8A6118" stroke-width="1.6"/><text x="635.0" y="147.0" text-anchor="middle" class="b">FastAPI / NestJS</text>
+  <rect x="560" y="210" width="150" height="44" rx="8" fill="#FFFFFF" stroke="#8A6118" stroke-width="1.6"/><text x="635.0" y="237.0" text-anchor="middle" class="b">Docker services</text>
+  <rect x="750" y="95" width="130" height="90" rx="14" fill="#FFFFFF" stroke="#8A6118" stroke-width="1.6"/><text x="815.0" y="140.0" text-anchor="middle" class="b">Databases</text><text x="815.0" y="157.0" text-anchor="middle" class="s">Postgres · Mongo</text>
+  <text x="815" y="170" text-anchor="middle" class="s">SQLite · Redis</text>
+  <rect x="20" y="140" width="150" height="44" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="1.6"/><text x="95.0" y="167.0" text-anchor="middle" class="b">GitHub main</text>
+  <rect x="20" y="225" width="150" height="44" rx="8" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="1.6"/><text x="95.0" y="252.0" text-anchor="middle" class="b">Uptime monitor</text>
+  <rect x="360" y="225" width="150" height="44" rx="22" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="1.6"/><text x="435.0" y="252.0" text-anchor="middle" class="b">Phone alerts</text>
+  <path d="M130,62 L166,62" class="f" marker-end="url(#ar)"/>
+  <path d="M320,62 C340,62 345,142 356,142" class="f" marker-end="url(#ar)"/>
+  <path d="M510,142 C535,142 535,52 556,52" class="f" marker-end="url(#ar)"/>
+  <path d="M510,142 L556,142" class="f" marker-end="url(#ar)"/>
+  <path d="M510,142 C535,142 535,232 556,232" class="f" marker-end="url(#ar)"/>
+  <path d="M710,52 C730,52 730,120 746,120" class="f" marker-end="url(#ar)"/>
+  <path d="M710,142 L746,142" class="f" marker-end="url(#ar)"/>
+  <path d="M710,232 C730,232 730,165 746,165" class="f" marker-end="url(#ar)"/>
+  <path d="M170,162 L356,150" class="f" marker-end="url(#ar)"/>
+  <text x="250" y="144" text-anchor="middle" class="s">deploy · check · rollback</text>
+  <path d="M170,247 L356,247" class="f2" marker-end="url(#ar)"/>
+  <text x="263" y="240" text-anchor="middle" class="s">alerts</text>
+</svg>

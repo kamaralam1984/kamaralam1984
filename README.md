@@ -11,7 +11,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typing.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg"/><img src="./assets/typing.svg" alt="Building LLM apps · Shipping voice AI · Running AI agents · Self-hosting 25+ apps" width="620"/></picture>
 
 <br/>
-<a href="https://kamaralam1984.github.io/kamaralam1984/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VIEW_LIVE_PROJECTS_SHOWCASE-18_live_AI_%26_SaaS_sites_%C2%B7_5_themes-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="View live projects showcase: 18 live AI and SaaS sites, 5 themes" height="36"/></a>
+<a href="https://kamaralam1984.github.io/kamaralam1984/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/button-light.svg"/><img src="./assets/button.svg" alt="View live projects showcase: 18 live AI and SaaS sites, 5 themes" width="420"/></picture></a>
 
 </div>
 
@@ -46,18 +46,7 @@ runs_on:    self-hosted · Cloudflare · PM2 · Docker
 | 📈 **Prediction & analytics** | Viral-potential scoring for social media videos with a Python AI service (Vid YT), and AI briefs from meetings (Zoom AI). |
 | 🛡️ **AI in production** | Fallbacks across providers, rate limits, prompt guardrails, honest "AI unavailable" states, monitoring and alerts. |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
-  <img src="https://img.shields.io/badge/Mistral_AI-FA520F?style=flat-square" alt="Mistral AI"/>
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" alt="DeepSeek"/>
-  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square" alt="OpenRouter"/>
-  <img src="https://img.shields.io/badge/Deepgram-13EF93?style=flat-square&logoColor=black" alt="Deepgram"/>
-  <img src="https://img.shields.io/badge/AssemblyAI-2545D3?style=flat-square" alt="AssemblyAI"/>
-  <img src="https://img.shields.io/badge/Piper_TTS-0F172A?style=flat-square" alt="Piper TTS"/>
-  <img src="https://img.shields.io/badge/Web_Speech_API-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Web Speech API"/>
-</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/aistack.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/aistack-light.svg"/><img src="./assets/aistack.svg" alt="AI stack: Google Gemini, Claude, Groq, Mistral AI, DeepSeek, OpenRouter, Deepgram, AssemblyAI, Piper TTS, Web Speech API" width="100%"/></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
 
@@ -65,17 +54,7 @@ runs_on:    self-hosted · Cloudflare · PM2 · Docker
 
 A self-hosted platform that serves **25+ live web apps** from my own hardware, at almost zero cloud cost:
 
-```mermaid
-flowchart LR
-    U([Users]) --> CF[Cloudflare edge<br/>tunnels · TLS]
-    CF --> P[Reverse proxies<br/>per-app routing]
-    P --> A1[Next.js apps]
-    P --> A2[FastAPI / NestJS APIs]
-    P --> A3[Docker services]
-    A1 & A2 & A3 --> D[(Postgres · MongoDB<br/>SQLite · Redis)]
-    G[GitHub main] -- auto-deploy · health check · rollback --> P
-    M[Uptime monitor] -. alerts .-> PH([Phone])
-```
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/arch.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/arch-light.svg"/><img src="./assets/arch.svg" alt="Users → Cloudflare edge → reverse proxies → Next.js apps, FastAPI/NestJS APIs and Docker services → databases; GitHub main auto-deploys with health check and rollback; uptime monitor alerts my phone" width="100%"/></picture></p>
 
 - **Zero-downtime style deploys:** a push to `main` is built, health-checked and swapped in, with automatic rollback.
 - **Monitoring and alerts:** every app is checked each minute, with push notifications on failure and on recovery.

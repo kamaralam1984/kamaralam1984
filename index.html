@@ -8,7 +8,8 @@
 <meta property="og:title" content="Kamar Alam — Live Projects">
 <meta property="og:description" content="18 live websites and SaaS products, self-hosted on infrastructure I run.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0B0F1A; --bg2: #121829; --card: #141B2D; --line: #243049;
@@ -283,15 +284,32 @@ async function check(host) {
   finally { clearTimeout(t); }
 }
 render();
-Promise.all(SITES.map((s) => check(s.h).then(render))).then(() => {
-  $("#s-up").textContent = Object.values(status).filter((v) => v === "up").length;
-});
+// live checks run after the page is visible, 4 at a time, so slow phones stay responsive
+async function runChecks() {
+  const queue = SITES.map((s) => s.h); let pending = 0;
+  const next = () => {
+    if (!queue.length) return pending ? null : finish();
+    pending++; const h = queue.shift();
+    check(h).then(() => { pending--; render(); next(); if (!queue.length && !pending) finish(); });
+  };
+  for (let i = 0; i < 4; i++) next();
+}
+function finish() { $("#s-up").textContent = Object.values(status).filter((v) => v === "up").length; }
+(window.requestIdleCallback || ((f) => setTimeout(f, 300)))(runChecks);
 
 // theme switcher: 5 themes, remembered per browser when storage is available
 const root = document.documentElement;
 const THEMES = ["midnight", "ivory", "neon", "ocean", "forest"];
+// extra fonts are only downloaded when a theme that uses them is chosen (faster first load on phones)
+const THEME_FONTS = { ivory: "Playfair+Display:wght@600;800", forest: "Space+Grotesk:wght@500;700" };
+function loadThemeFont(t) {
+  const fam = THEME_FONTS[t]; if (!fam || document.getElementById("font-" + t)) return;
+  const l = document.createElement("link"); l.id = "font-" + t; l.rel = "stylesheet";
+  l.href = `https://fonts.googleapis.com/css2?family=${fam}&display=swap`; document.head.appendChild(l);
+}
 function setTheme(t, save) {
   if (!THEMES.includes(t)) t = "midnight";
+  loadThemeFont(t);
   root.dataset.theme = t;
   document.querySelectorAll(".sw").forEach((b) => b.setAttribute("aria-pressed", b.dataset.t === t));
   if (save) { try { localStorage.setItem("theme", t); } catch {} }
