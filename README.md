@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Kamar Alam — AI Engineer at CoachEasily · Founder, KVL Business Solutions" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg"/>
+  <img src="./assets/header.svg" alt="Kamar Alam — AI Engineer at CoachEasily · Founder, KVL Business Solutions" width="100%"/>
+</picture>
 
 <a href="https://www.kvlbusinesssolutions.com"><img src="https://img.shields.io/badge/KVL_Business_Solutions-kvlbusinesssolutions.com-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="KVL Business Solutions"/></a>
 <img src="https://img.shields.io/badge/Based_in-Patna,_India-34D399?style=for-the-badge&labelColor=0B0F1A" alt="Patna, India"/>

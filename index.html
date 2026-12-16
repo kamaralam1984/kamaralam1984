@@ -15,8 +15,12 @@
     --fg: #E8ECF4; --mut: #8FA3BF; --gold: #D4A853; --gold2: #F5D27A;
     --ok: #34D399; --warn: #F59E0B; --off: #64748B; --blue: #60A5FA;
   }
-  :root[data-theme="light"] { --bg:#F7F5EF; --bg2:#FFFFFF; --card:#FFFFFF; --line:#E6E1D3; --fg:#141824; --mut:#5B6577; --gold:#A8782A; --gold2:#C9973C; }
-  :root[data-theme="dark"] { --bg:#0B0F1A; --bg2:#121829; --card:#141B2D; --line:#243049; --fg:#E8ECF4; --mut:#8FA3BF; --gold:#D4A853; --gold2:#F5D27A; }
+  /* 5 themes (2026-12-16). --gold/--gold2 = accent, --blue = second accent. Default = midnight (the :root values). */
+  :root[data-theme="midnight"] { --bg:#0B0F1A; --bg2:#121829; --card:#141B2D; --line:#243049; --fg:#E8ECF4; --mut:#8FA3BF; --gold:#D4A853; --gold2:#F5D27A; --blue:#60A5FA; --ok:#34D399; }
+  :root[data-theme="ivory"]    { --bg:#F7F5EF; --bg2:#FFFFFF; --card:#FFFFFF; --line:#E6E1D3; --fg:#141824; --mut:#5B6577; --gold:#A8782A; --gold2:#C9973C; --blue:#2563EB; --ok:#059669; }
+  :root[data-theme="neon"]     { --bg:#0A0614; --bg2:#140B26; --card:#170D2B; --line:#33204F; --fg:#F3EAFF; --mut:#A99BC8; --gold:#E040FB; --gold2:#FF7AE6; --blue:#22D3EE; --ok:#4ADE80; }
+  :root[data-theme="ocean"]    { --bg:#04121C; --bg2:#08202E; --card:#0A2433; --line:#163C50; --fg:#E3F4FA; --mut:#86AABB; --gold:#22B8CF; --gold2:#7FE3F0; --blue:#3B82F6; --ok:#34D399; }
+  :root[data-theme="forest"]   { --bg:#07130D; --bg2:#0C1F15; --card:#0F2418; --line:#1E3F2B; --fg:#E6F4EA; --mut:#8DB39A; --gold:#4ADE80; --gold2:#A7F3C0; --blue:#FACC15; --ok:#86EFAC; }
 
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--bg); color: var(--fg); font-family: Inter, system-ui, -apple-system, sans-serif; }
@@ -80,7 +84,19 @@
 
   footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--mut); font-size: 14px; }
   footer a { color: var(--gold); font-weight: 600; }
-  .theme { background: var(--card); border: 1px solid var(--line); color: var(--fg); border-radius: 999px; padding: 6px 12px; cursor: pointer; font: 600 12px Inter, sans-serif; }
+  .themes { position: fixed; top: 16px; right: 16px; z-index: 10; display: flex; align-items: center; gap: 8px;
+    background: color-mix(in srgb, var(--card) 85%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--line); border-radius: 999px; padding: 7px 10px; box-shadow: 0 10px 30px -18px #000; }
+  .themes span { font: 600 11px Inter, sans-serif; color: var(--mut); text-transform: uppercase; letter-spacing: .08em; margin: 0 4px 0 2px; }
+  .sw { width: 22px; height: 22px; border-radius: 50%; border: 2px solid transparent; cursor: pointer; padding: 0; transition: transform .2s; }
+  .sw:hover { transform: scale(1.15); }
+  .sw[aria-pressed="true"] { border-color: var(--fg); box-shadow: 0 0 0 2px var(--bg); }
+  .sw[data-t="midnight"] { background: linear-gradient(135deg, #0B0F1A 50%, #D4A853 50%); }
+  .sw[data-t="ivory"]    { background: linear-gradient(135deg, #F7F5EF 50%, #A8782A 50%); }
+  .sw[data-t="neon"]     { background: linear-gradient(135deg, #170D2B 50%, #E040FB 50%); }
+  .sw[data-t="ocean"]    { background: linear-gradient(135deg, #0A2433 50%, #22B8CF 50%); }
+  .sw[data-t="forest"]   { background: linear-gradient(135deg, #0F2418 50%, #4ADE80 50%); }
+  @media (max-width: 760px) { .themes { top: auto; bottom: 14px; right: 50%; transform: translateX(50%); } .themes span { display: none; } }
 
   @media (max-width: 760px) {
     header.hero { grid-template-columns: 1fr; }
@@ -92,6 +108,13 @@
 </head>
 <body>
 <div class="bgfx"></div><div class="grid"></div>
+<div class="themes" role="group" aria-label="Choose a theme" id="themes"><span>Theme</span>
+  <button class="sw" type="button" data-t="midnight" title="Midnight Gold" aria-label="Midnight Gold theme"></button>
+  <button class="sw" type="button" data-t="ivory" title="Ivory" aria-label="Ivory theme"></button>
+  <button class="sw" type="button" data-t="neon" title="Neon" aria-label="Neon theme"></button>
+  <button class="sw" type="button" data-t="ocean" title="Ocean" aria-label="Ocean theme"></button>
+  <button class="sw" type="button" data-t="forest" title="Forest" aria-label="Forest theme"></button>
+</div>
 <main>
   <header class="hero">
     <div>
@@ -116,7 +139,7 @@
 
   <footer>
     <span>© <span id="yr"></span> Kamar Alam · <a href="https://kvlbusinesssolutions.com">kvlbusinesssolutions.com</a></span>
-    <button class="theme" id="theme" type="button">◐ Theme</button>
+
   </footer>
 </main>
 
@@ -189,14 +212,18 @@ Promise.all(SITES.map((s) => check(s.h).then(render))).then(() => {
   $("#s-up").textContent = Object.values(status).filter((v) => v === "up").length;
 });
 
-// theme toggle (remembered per browser when storage is available)
+// theme switcher: 5 themes, remembered per browser when storage is available
 const root = document.documentElement;
-try { const t = localStorage.getItem("theme"); if (t) root.dataset.theme = t; } catch {}
-$("#theme").addEventListener("click", () => {
-  const dark = (root.dataset.theme || "dark") === "dark";
-  root.dataset.theme = dark ? "light" : "dark";
-  try { localStorage.setItem("theme", root.dataset.theme); } catch {}
-});
+const THEMES = ["midnight", "ivory", "neon", "ocean", "forest"];
+function setTheme(t, save) {
+  if (!THEMES.includes(t)) t = "midnight";
+  root.dataset.theme = t;
+  document.querySelectorAll(".sw").forEach((b) => b.setAttribute("aria-pressed", b.dataset.t === t));
+  if (save) { try { localStorage.setItem("theme", t); } catch {} }
+}
+let saved = null; try { saved = localStorage.getItem("theme"); } catch {}
+setTheme(saved === "dark" ? "midnight" : saved === "light" ? "ivory" : saved, false);
+$("#themes").addEventListener("click", (e) => { const b = e.target.closest(".sw"); if (b) setTheme(b.dataset.t, true); });
 </script>
 </body>
 </html>
