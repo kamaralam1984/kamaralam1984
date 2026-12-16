@@ -6,13 +6,16 @@
   <img src="./assets/header.svg" alt="Kamar Alam — AI Engineer at CoachEasily · Founder, KVL Business Solutions" width="100%"/>
 </picture>
 
-<a href="https://www.kvlbusinesssolutions.com"><img src="https://img.shields.io/badge/KVL_Business_Solutions-kvlbusinesssolutions.com-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="KVL Business Solutions"/></a>
-<img src="https://img.shields.io/badge/Based_in-Patna,_India-34D399?style=for-the-badge&labelColor=0B0F1A" alt="Patna, India"/>
+<a href="https://www.kvlbusinesssolutions.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/brand.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/brand-light.svg"/><img src="./assets/brand.svg" alt="KVL Business Solutions — ERP, CRM, AI automation and SaaS" width="100%"/></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typing.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg"/><img src="./assets/typing.svg" alt="Building LLM apps · Shipping voice AI · Running AI agents · Self-hosting 25+ apps" width="620"/></picture>
 
 <br/>
 <a href="https://kamaralam1984.github.io/kamaralam1984/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VIEW_LIVE_PROJECTS_SHOWCASE-18_live_AI_%26_SaaS_sites_%C2%B7_5_themes-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="View live projects showcase: 18 live AI and SaaS sites, 5 themes" height="36"/></a>
 
 </div>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
 
 ### 👋 About me
 
@@ -30,6 +33,8 @@ languages:  TypeScript · Python · Dart
 ships_with: Next.js · NestJS · FastAPI · Flutter · Electron
 runs_on:    self-hosted · Cloudflare · PM2 · Docker
 ```
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
 
 ### ✨ AI engineering
 
@@ -54,6 +59,8 @@ runs_on:    self-hosted · Cloudflare · PM2 · Docker
   <img src="https://img.shields.io/badge/Web_Speech_API-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Web Speech API"/>
 </p>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
+
 ### 🛰️ What I run in production
 
 A self-hosted platform that serves **25+ live web apps** from my own hardware, at almost zero cloud cost:
@@ -74,9 +81,13 @@ flowchart LR
 - **Monitoring and alerts:** every app is checked each minute, with push notifications on failure and on recovery.
 - **Backups and failover:** scheduled, integrity-checked database backups on a separate disk; hot-standby apps take over when a server goes down.
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
+
 ### 🌍 Live in production
 
 Every link below is running right now on the self-hosted platform described above. **[Open the visual showcase →](https://kamaralam1984.github.io/kamaralam1984/)**
+
+<p align="center"><a href="https://kamaralam1984.github.io/kamaralam1984/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ticker.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/ticker-light.svg"/><img src="./assets/ticker.svg" alt="Live sites ticker" width="100%"/></picture></a></p>
 
 | | Website | What it is |
 |---|---|---|
@@ -98,6 +109,8 @@ Every link below is running right now on the self-hosted platform described abov
 | 🚀 | [launcher-demo.kvlbusinesssolutions.com](https://launcher-demo.kvlbusinesssolutions.com) | Website Launcher demo: no-code sites from the KVL hosting panel |
 | 🏗️ | [builder-demo.kvlbusinesssolutions.com](https://builder-demo.kvlbusinesssolutions.com) | Site Builder demo |
 | 📝 | [wp-demo.kvlbusinesssolutions.com](https://wp-demo.kvlbusinesssolutions.com) | One-click WordPress hosting demo |
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
 
 ### 🚀 Featured AI & SaaS projects
 
@@ -168,6 +181,8 @@ Hosting control panel used to launch websites, Docker apps and databases, monito
 </tr>
 </table>
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
+
 ### 🧰 Tech stack
 
 <p align="center">
@@ -175,6 +190,8 @@ Hosting control panel used to launch websites, Docker apps and databases, monito
   <br/>
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,prisma,docker,nginx,cloudflare,linux,apple,git,github&perline=12" alt="Data and infrastructure"/>
 </p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"/><img src="./assets/divider.svg" alt="" width="100%"/></picture></p>
 
 ### 🐍 Contributions
 
