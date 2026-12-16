@@ -9,6 +9,9 @@
 <a href="https://www.kvlbusinesssolutions.com"><img src="https://img.shields.io/badge/KVL_Business_Solutions-kvlbusinesssolutions.com-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="KVL Business Solutions"/></a>
 <img src="https://img.shields.io/badge/Based_in-Patna,_India-34D399?style=for-the-badge&labelColor=0B0F1A" alt="Patna, India"/>
 
+<br/>
+<a href="https://kamaralam1984.github.io/kamaralam1984/"><img src="https://img.shields.io/badge/%F0%9F%9A%80_VIEW_LIVE_PROJECTS_SHOWCASE-18_live_AI_%26_SaaS_sites_%C2%B7_5_themes-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="View live projects showcase: 18 live AI and SaaS sites, 5 themes" height="36"/></a>
+
 </div>
 
 ### 👋 About me
