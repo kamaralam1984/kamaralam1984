@@ -50,7 +50,7 @@ Every link below is running right now on the self-hosted platform described abov
 | 🏢 | [kvlbusinesssolutions.com](https://kvlbusinesssolutions.com) | KVL Business Solutions: custom ERP, CRM and AI software company |
 | 👤 | [kamaralam.kvlbusinesssolutions.com](https://kamaralam.kvlbusinesssolutions.com) | Personal portfolio |
 | 🛡️ | [kvltrack.kvlbusinesssolutions.com](https://kvltrack.kvlbusinesssolutions.com) | KVL Track: family safety app with live location, SOS and geofences |
-| 🧭 | [gravitypro.kvlbusinesssolutions.com](https://gravitypro.kvlbusinesssolutions.com) | Gravity: family safety and live map with road-snapped routes |
+| 🗺️ | [gravitypro.kvlbusinesssolutions.com](https://gravitypro.kvlbusinesssolutions.com) | Gravity: family safety and live map with road-snapped routes |
 | 🎬 | [vidyt.com](https://vidyt.com) | VidYT: AI-powered video SEO and growth platform |
 | 🏠 | [aapkaplot.com](https://aapkaplot.com) | AapKaPlot: AI-powered real estate for nearby plots, flats and houses |
 | 🤖 | [growthos.kvlbusinesssolutions.com](https://growthos.kvlbusinesssolutions.com) | KVL GrowthOS: an AI workforce that grows a business 24/7 |
@@ -59,11 +59,11 @@ Every link below is running right now on the self-hosted platform described abov
 | 🍽️ | [restro.kvlbusinesssolutions.com](https://restro.kvlbusinesssolutions.com) | Restro OS: restaurant ordering, reservations and management |
 | 🏫 | [school.kvlbusinesssolutions.com](https://school.kvlbusinesssolutions.com) | School ERP: web, admin, student, parent and teacher portals |
 | 💍 | [demo.kvlbusinesssolutions.com](https://demo.kvlbusinesssolutions.com) | Jewellery ERP: live demo store (Shree Lakshmi Jewellers) |
-| 🧵 | [naazcreation.kvlbusinesssolutions.com](https://naazcreation.kvlbusinesssolutions.com) | Nazi Creation: handcrafted-goods e-commerce store |
+| 🛍️ | [naazcreation.kvlbusinesssolutions.com](https://naazcreation.kvlbusinesssolutions.com) | Nazi Creation: handcrafted-goods e-commerce store |
 | 🗣️ | [ai.kvlbusinesssolutions.com](https://ai.kvlbusinesssolutions.com) | Piyu: personal voice assistant |
 | 💪 | [bodytracker.kvlbusinesssolutions.com](https://bodytracker.kvlbusinesssolutions.com) | Body Tracker: fitness and body-metrics tracker |
 | 🚀 | [launcher-demo.kvlbusinesssolutions.com](https://launcher-demo.kvlbusinesssolutions.com) | Website Launcher demo: no-code sites from the KVL hosting panel |
-| 🧱 | [builder-demo.kvlbusinesssolutions.com](https://builder-demo.kvlbusinesssolutions.com) | Site Builder demo |
+| 🏗️ | [builder-demo.kvlbusinesssolutions.com](https://builder-demo.kvlbusinesssolutions.com) | Site Builder demo |
 | 📝 | [wp-demo.kvlbusinesssolutions.com](https://wp-demo.kvlbusinesssolutions.com) | One-click WordPress hosting demo |
 
 ### 🚀 Featured projects
