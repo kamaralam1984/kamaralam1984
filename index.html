@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kamar Alam — Live Projects</title>
+<title>Kamar Alam — AI Engineer · Live Projects</title>
 <meta name="description" content="Live production websites and SaaS products built and self-hosted by Kamar Alam, Founder & CEO of KVL Business Solutions.">
 <meta property="og:title" content="Kamar Alam — Live Projects">
 <meta property="og:description" content="18 live websites and SaaS products, self-hosted on infrastructure I run.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0B0F1A; --bg2: #121829; --card: #141B2D; --line: #243049;
@@ -98,7 +98,82 @@
   .sw[data-t="forest"]   { background: linear-gradient(135deg, #0F2418 50%, #4ADE80 50%); }
   @media (max-width: 760px) { .themes { top: auto; bottom: 14px; right: 50%; transform: translateX(50%); } .themes span { display: none; } }
 
+
+  /* ───────────── per-theme DESIGNS (not just colours) ───────────── */
+  .blobs { position: fixed; inset: 0; pointer-events: none; z-index: 0; display: none; overflow: hidden; }
+  .blobs i { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .55; animation: float 18s ease-in-out infinite; }
+  .blobs i:nth-child(1) { width: 420px; height: 420px; left: -80px; top: 10%; background: #0EA5E9; }
+  .blobs i:nth-child(2) { width: 360px; height: 360px; right: -60px; top: 40%; background: #14B8A6; animation-delay: -6s; }
+  .blobs i:nth-child(3) { width: 300px; height: 300px; left: 40%; bottom: -120px; background: #6366F1; animation-delay: -12s; }
+  @keyframes float { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(40px,-30px) scale(1.12); } }
+  .scan { position: fixed; inset: 0; pointer-events: none; z-index: 2; display: none;
+    background: repeating-linear-gradient(to bottom, rgba(255,255,255,.035) 0 1px, transparent 1px 3px); mix-blend-mode: overlay; }
+
+  /* IVORY — editorial magazine */
+  [data-theme="ivory"] .grid, [data-theme="ivory"] .bgfx { display: none; }
+  [data-theme="ivory"] h1 { font-family: 'Playfair Display', Georgia, serif; font-weight: 800; letter-spacing: -.01em; }
+  [data-theme="ivory"] h1 span { background: none; color: var(--gold); font-style: italic; }
+  [data-theme="ivory"] header.hero { border-bottom: 3px double var(--fg); padding-bottom: 28px; }
+  [data-theme="ivory"] .eyebrow { color: var(--fg); letter-spacing: .25em; }
+  [data-theme="ivory"] .stat { border-radius: 0; border: 0; border-left: 2px solid var(--fg); background: transparent; }
+  [data-theme="ivory"] .stat b { font-family: 'Playfair Display', serif; }
+  [data-theme="ivory"] .chip, [data-theme="ivory"] .search { border-radius: 0; }
+  [data-theme="ivory"] .cards { grid-template-columns: repeat(auto-fill, minmax(460px, 1fr)); gap: 0; border-top: 1px solid var(--fg); }
+  [data-theme="ivory"] .card { border-radius: 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; flex-direction: row; flex-wrap: wrap; align-items: flex-start; padding: 22px 6px; }
+  [data-theme="ivory"] .card::before { display: none; }
+  [data-theme="ivory"] .card:hover { transform: none; box-shadow: none; background: color-mix(in srgb, var(--gold) 6%, transparent); }
+  [data-theme="ivory"] .card .top { flex: 1 1 100%; }
+  [data-theme="ivory"] .icon { border-radius: 0; background: var(--fg); color: var(--bg); box-shadow: none; font-family: 'Playfair Display', serif; }
+  [data-theme="ivory"] .name { font-family: 'Playfair Display', serif; font-size: 21px; }
+  [data-theme="ivory"] .tag { border-radius: 0; background: transparent; border: 1px solid var(--gold); }
+  [data-theme="ivory"] .card .foot { flex: 1 1 100%; }
+
+  /* NEON — cyberpunk terminal */
+  [data-theme="neon"] .scan { display: block; }
+  [data-theme="neon"] body, [data-theme="neon"] .lead, [data-theme="neon"] .desc, [data-theme="neon"] .chip, [data-theme="neon"] .search { font-family: 'JetBrains Mono', monospace; }
+  [data-theme="neon"] h1 { font-family: 'JetBrains Mono', monospace; text-transform: uppercase; font-size: clamp(30px, 5vw, 52px); letter-spacing: -.02em; }
+  [data-theme="neon"] h1 span { background: none; color: var(--gold2); text-shadow: 0 0 12px var(--gold), 0 0 32px var(--gold), 2px 0 0 var(--blue); }
+  [data-theme="neon"] .eyebrow::before { content: "> "; color: var(--blue); }
+  [data-theme="neon"] .stat, [data-theme="neon"] .card, [data-theme="neon"] .chip, [data-theme="neon"] .search, [data-theme="neon"] .tag, [data-theme="neon"] .icon { border-radius: 2px; }
+  [data-theme="neon"] .stat, [data-theme="neon"] .card { border-color: color-mix(in srgb, var(--gold) 55%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--gold) 25%, transparent), 0 0 22px -8px var(--gold); }
+  [data-theme="neon"] .card { clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px)); }
+  [data-theme="neon"] .card:hover { box-shadow: 0 0 0 1px var(--gold2), 0 0 36px -6px var(--gold); transform: translateY(-2px); }
+  [data-theme="neon"] .name { text-transform: uppercase; font-family: 'JetBrains Mono', monospace; font-size: 15px; letter-spacing: .04em; }
+  [data-theme="neon"] .icon { background: transparent; border: 1px solid var(--gold); color: var(--gold2); text-shadow: 0 0 8px var(--gold); box-shadow: inset 0 0 12px -4px var(--gold); }
+  [data-theme="neon"] .chip[aria-pressed="true"] { box-shadow: 0 0 16px -2px var(--gold); }
+  [data-theme="neon"] .visit::before { content: "["; } [data-theme="neon"] .visit::after { content: "]"; }
+
+  /* OCEAN — glassmorphism */
+  [data-theme="ocean"] .blobs { display: block; }
+  [data-theme="ocean"] .grid { display: none; }
+  [data-theme="ocean"] .stat, [data-theme="ocean"] .card, [data-theme="ocean"] .chip, [data-theme="ocean"] .search {
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(18px) saturate(140%); -webkit-backdrop-filter: blur(18px) saturate(140%); }
+  [data-theme="ocean"] .card { border-radius: 28px; }
+  [data-theme="ocean"] .stat { border-radius: 22px; }
+  [data-theme="ocean"] .card::before { display: none; }
+  [data-theme="ocean"] .card:hover { background: rgba(255,255,255,.11); box-shadow: 0 24px 50px -24px rgba(34,184,207,.6); }
+  [data-theme="ocean"] .icon { border-radius: 50%; background: linear-gradient(135deg, var(--gold2), var(--blue)); }
+  [data-theme="ocean"] h1 { font-weight: 700; letter-spacing: -.035em; }
+  [data-theme="ocean"] h1 span { background: linear-gradient(90deg, var(--gold2), var(--blue)); -webkit-background-clip: text; background-clip: text; }
+  [data-theme="ocean"] .chip[aria-pressed="true"] { background: rgba(127,227,240,.25); color: var(--fg); border-color: rgba(127,227,240,.5); }
+
+  /* FOREST — neo-brutalism */
+  [data-theme="forest"] .bgfx { display: none; }
+  [data-theme="forest"] h1, [data-theme="forest"] .name, [data-theme="forest"] .stat b { font-family: 'Space Grotesk', Inter, sans-serif; }
+  [data-theme="forest"] h1 { font-weight: 700; }
+  [data-theme="forest"] h1 span { background: var(--gold); color: var(--bg); -webkit-background-clip: border-box; background-clip: border-box; padding: 0 .18em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  [data-theme="forest"] .stat, [data-theme="forest"] .card, [data-theme="forest"] .chip, [data-theme="forest"] .search {
+    border: 2.5px solid var(--gold); border-radius: 6px; box-shadow: 6px 6px 0 0 var(--gold); }
+  [data-theme="forest"] .card::before { display: none; }
+  [data-theme="forest"] .card:hover { transform: translate(-3px,-3px); box-shadow: 9px 9px 0 0 var(--gold); }
+  [data-theme="forest"] .chip { box-shadow: 3px 3px 0 0 var(--gold); }
+  [data-theme="forest"] .chip[aria-pressed="true"] { transform: translate(3px,3px); box-shadow: none; }
+  [data-theme="forest"] .icon { border-radius: 6px; border: 2.5px solid var(--bg); box-shadow: 3px 3px 0 0 var(--blue); }
+  [data-theme="forest"] .tag { border-radius: 4px; background: var(--blue); color: #07130D; transform: rotate(-3deg); }
+  [data-theme="forest"] .name { font-size: 19px; }
+
   @media (max-width: 760px) {
+    [data-theme="ivory"] .cards { grid-template-columns: 1fr; }
     header.hero { grid-template-columns: 1fr; }
     .search { margin-left: 0; max-width: none; }
     .cards { grid-template-columns: 1fr; }
@@ -107,7 +182,7 @@
 </style>
 </head>
 <body>
-<div class="bgfx"></div><div class="grid"></div>
+<div class="bgfx"></div><div class="grid"></div><div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div><div class="scan" aria-hidden="true"></div>
 <div class="themes" role="group" aria-label="Choose a theme" id="themes"><span>Theme</span>
   <button class="sw" type="button" data-t="midnight" title="Midnight Gold" aria-label="Midnight Gold theme"></button>
   <button class="sw" type="button" data-t="ivory" title="Ivory" aria-label="Ivory theme"></button>
@@ -119,8 +194,8 @@
   <header class="hero">
     <div>
       <div class="eyebrow">Kamar Alam · AI Engineer @ CoachEasily · Founder, KVL Business Solutions</div>
-      <h1>Software that is <span>live in production.</span></h1>
-      <p class="lead">Websites and SaaS products I've built and run myself on infrastructure I operate: Cloudflare Tunnels, automated GitHub deploys, uptime monitoring and daily backups.</p>
+      <h1>AI &amp; software that is <span>live in production.</span></h1>
+      <p class="lead">AI products, SaaS platforms and websites I've built as an AI engineer and run myself: LLM apps, voice AI and chatbots on infrastructure I operate, with automated deploys, monitoring and backups.</p>
     </div>
     <div class="stats">
       <div class="stat"><b id="s-total">0</b><small>Live sites</small></div>

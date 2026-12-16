@@ -22,11 +22,34 @@ I don't stop at the code. I also run the production myself, on infrastructure I 
 ```yaml
 role:       AI Engineer @ CoachEasily
 founder:    KVL Business Solutions
-focus:      ERP · CRM · AI automation · SaaS · mobile apps
+focus:      LLM apps · AI agents · voice AI · AI automation · SaaS
 languages:  TypeScript · Python · Dart
 ships_with: Next.js · NestJS · FastAPI · Flutter · Electron
 runs_on:    self-hosted · Cloudflare · PM2 · Docker
 ```
+
+### ✨ AI engineering
+
+| Area | What I've built and run |
+|---|---|
+| 🤖 **LLM apps & agents** | A multi-provider LLM layer with automatic failover (Groq → Mistral → DeepSeek → Together → OpenRouter) and per-IP cost guards. A website-auditing agent that proposes fixes on isolated branches (KMR AI). An AI-workforce SaaS (GrowthOS). |
+| 🎙️ **Voice AI** | AI calling with an auto-dialing engine (KVL AI Call). Real-time English → Hindi/Hinglish meeting translation with drafted replies (Live Translator). A personal voice assistant with neural TTS (Piyu). |
+| 💬 **Chatbots & assistants** | An installable AI chatbot for any website (Super AI), plus in-app AI assistants and moderation for family and education products. |
+| 📈 **Prediction & analytics** | Viral-potential scoring for social media videos with a Python AI service (Vid YT), and AI briefs from meetings (Zoom AI). |
+| 🛡️ **AI in production** | Fallbacks across providers, rate limits, prompt guardrails, honest "AI unavailable" states, monitoring and alerts. |
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
+  <img src="https://img.shields.io/badge/Mistral_AI-FA520F?style=flat-square" alt="Mistral AI"/>
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square" alt="DeepSeek"/>
+  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square" alt="OpenRouter"/>
+  <img src="https://img.shields.io/badge/Deepgram-13EF93?style=flat-square&logoColor=black" alt="Deepgram"/>
+  <img src="https://img.shields.io/badge/AssemblyAI-2545D3?style=flat-square" alt="AssemblyAI"/>
+  <img src="https://img.shields.io/badge/Piper_TTS-0F172A?style=flat-square" alt="Piper TTS"/>
+  <img src="https://img.shields.io/badge/Web_Speech_API-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Web Speech API"/>
+</p>
 
 ### 🛰️ What I run in production
 
@@ -73,15 +96,15 @@ Every link below is running right now on the self-hosted platform described abov
 | 🏗️ | [builder-demo.kvlbusinesssolutions.com](https://builder-demo.kvlbusinesssolutions.com) | Site Builder demo |
 | 📝 | [wp-demo.kvlbusinesssolutions.com](https://wp-demo.kvlbusinesssolutions.com) | One-click WordPress hosting demo |
 
-### 🚀 Featured projects
+### 🚀 Featured AI & SaaS projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🛡️ [KVL Track](https://github.com/kamaralam1984/GRAVITY)
-Family-safety platform: live location on a map, SOS with GPS, geofences, family chat, plus parent, child and admin dashboards.
-<br/><sub>Next.js 14 · FastAPI · Flutter · WebSockets · Leaflet</sub>
+#### 🎥 [KVL Zoom AI](https://github.com/kamaralam1984/Zoom-Ai)
+Multi-tenant Zoom meeting and webinar automation: verified attendance, rewards wallet, CRM hub, AI briefs and a visual workflow studio.
+<br/><sub>TypeScript · SaaS · Workflow automation</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -111,25 +134,25 @@ AI-powered video analysis that scores and predicts the viral potential of social
 <tr>
 <td valign="top">
 
-#### 🍽️ [Restro OS](https://github.com/kamaralam1984/Restro)
-Multi-tenant restaurant management SaaS covering orders, tables, billing and staff, with each restaurant isolated in its own tenant.
-<br/><sub>Next.js 14 · Node.js / Express · MongoDB</sub>
+#### 🔍 [KMR AI](https://github.com/kamaralam1984/KMR-AI-tech)
+Scans websites, explains real issues with evidence and proposes fixes on isolated branches. Changes are verified only after they are explicitly approved.
+<br/><sub>Python · AI agents · Safe-by-design workflow</sub>
 
 </td>
 <td valign="top">
 
-#### 🔍 [KMR AI](https://github.com/kamaralam1984/KMR-AI-tech)
-Scans websites, explains real issues with evidence and proposes fixes on isolated branches. Changes are verified only after they are explicitly approved.
-<br/><sub>Python · AI agents · Safe-by-design workflow</sub>
+#### 🍽️ [Restro OS](https://github.com/kamaralam1984/Restro)
+Multi-tenant restaurant management SaaS covering orders, tables, billing and staff, with each restaurant isolated in its own tenant.
+<br/><sub>Next.js 14 · Node.js / Express · MongoDB</sub>
 
 </td>
 </tr>
 <tr>
 <td valign="top">
 
-#### 🎥 [KVL Zoom AI](https://github.com/kamaralam1984/Zoom-Ai)
-Multi-tenant Zoom meeting and webinar automation: verified attendance, rewards wallet, CRM hub, AI briefs and a visual workflow studio.
-<br/><sub>TypeScript · SaaS · Workflow automation</sub>
+#### 🛡️ [KVL Track](https://github.com/kamaralam1984/GRAVITY)
+Family-safety platform: live location on a map, SOS with GPS, geofences, family chat, plus parent, child and admin dashboards.
+<br/><sub>Next.js 14 · FastAPI · Flutter · WebSockets · Leaflet</sub>
 
 </td>
 <td valign="top">
