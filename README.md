@@ -4,7 +4,6 @@
 
 <a href="https://www.kvlbusinesssolutions.com"><img src="https://img.shields.io/badge/KVL_Business_Solutions-kvlbusinesssolutions.com-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="KVL Business Solutions"/></a>
 <img src="https://img.shields.io/badge/Based_in-Patna,_India-34D399?style=for-the-badge&labelColor=0B0F1A" alt="Patna, India"/>
-<img src="https://img.shields.io/badge/Open_to-Client_projects-60A5FA?style=for-the-badge&labelColor=0B0F1A" alt="Open to client projects"/>
 
 </div>
 
