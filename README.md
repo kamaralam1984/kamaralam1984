@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Kamar Alam — Founder, KVL Business Solutions · Full-stack & AI Engineer" width="100%"/>
+<img src="./assets/header.svg" alt="Kamar Alam — AI Engineer at CoachEasily · Founder, KVL Business Solutions" width="100%"/>
 
 <a href="https://www.kvlbusinesssolutions.com"><img src="https://img.shields.io/badge/KVL_Business_Solutions-kvlbusinesssolutions.com-D4A853?style=for-the-badge&labelColor=0B0F1A" alt="KVL Business Solutions"/></a>
 <img src="https://img.shields.io/badge/Based_in-Patna,_India-34D399?style=for-the-badge&labelColor=0B0F1A" alt="Patna, India"/>
@@ -9,11 +9,13 @@
 
 ### 👋 About me
 
-I build software that businesses run on: ERP and CRM systems, AI automation, multi-tenant SaaS and mobile apps.
+I'm an **AI Engineer at CoachEasily** and the founder of **KVL Business Solutions**.
+I build software that businesses run on: AI automation, ERP and CRM systems, multi-tenant SaaS and mobile apps.
 I don't stop at the code. I also run the production myself, on infrastructure I set up and operate.
 
 ```yaml
-role:       Founder & CEO @ KVL Business Solutions
+role:       AI Engineer @ CoachEasily
+founder:    KVL Business Solutions
 focus:      ERP · CRM · AI automation · SaaS · mobile apps
 languages:  TypeScript · Python · Dart
 ships_with: Next.js · NestJS · FastAPI · Flutter · Electron
