@@ -9,6 +9,8 @@
 
 ### 👋 About me
 
+<img src="./assets/ai-engineer.jpg" alt="Kamar Alam — AI Engineer. Proud to build what's next." width="300" align="right"/>
+
 I'm an **AI Engineer at CoachEasily** and the founder of **KVL Business Solutions**.
 I build software that businesses run on: AI automation, ERP and CRM systems, multi-tenant SaaS and mobile apps.
 I don't stop at the code. I also run the production myself, on infrastructure I set up and operate.
@@ -19,7 +21,7 @@ founder:    KVL Business Solutions
 focus:      ERP · CRM · AI automation · SaaS · mobile apps
 languages:  TypeScript · Python · Dart
 ships_with: Next.js · NestJS · FastAPI · Flutter · Electron
-runs_on:    self-hosted servers · Cloudflare Tunnels · PM2 · Docker
+runs_on:    self-hosted · Cloudflare · PM2 · Docker
 ```
 
 ### 🛰️ What I run in production
