@@ -11,7 +11,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/typing.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg"/><img src="./assets/typing.svg" alt="Building LLM apps · Shipping voice AI · Running AI agents · Self-hosting 25+ apps" width="620"/></picture>
 
 <br/>
-<a href="https://kamaralam1984.github.io/kamaralam1984/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/button-light.svg"/><img src="./assets/button.svg" alt="View live projects showcase: 18 live AI and SaaS sites, 5 themes" width="420"/></picture></a>
+<a href="https://kamaralam1984.github.io/kamaralam1984/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/button-light.svg"/><img src="./assets/button.svg" alt="View live projects showcase: 19 live AI and SaaS sites, 5 themes" width="420"/></picture></a>
 
 </div>
 
@@ -77,6 +77,7 @@ Every link below is running right now on the self-hosted platform described abov
 | 🎬 | [vidyt.com](https://vidyt.com) | VidYT: AI-powered video SEO and growth platform |
 | 🏠 | [aapkaplot.com](https://aapkaplot.com) | AapKaPlot: AI-powered real estate for nearby plots, flats and houses |
 | 🤖 | [growthos.kvlbusinesssolutions.com](https://growthos.kvlbusinesssolutions.com) | KVL GrowthOS: an AI workforce that grows a business 24/7 |
+| 🎯 | [leads.kvlbusinesssolutions.com](https://leads.kvlbusinesssolutions.com) | LeadSaathi: AI lead finder, WhatsApp AI bot, CRM and multilingual business directory |
 | 💬 | [superai.kvlbusinesssolutions.com](https://superai.kvlbusinesssolutions.com) | KVL Super AI: installable AI chatbot for any website |
 | 📊 | [crm.kvlbusinesssolutions.com](https://crm.kvlbusinesssolutions.com) | Maxness: enterprise CRM platform |
 | 🍽️ | [restro.kvlbusinesssolutions.com](https://restro.kvlbusinesssolutions.com) | Restro OS: restaurant ordering, reservations and management |
@@ -95,16 +96,25 @@ Every link below is running right now on the self-hosted platform described abov
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+#### 🎯 [LeadSaathi](https://leads.kvlbusinesssolutions.com) <sub>new · live</sub>
+Zero-cost AI lead finder and growth platform for small businesses: leads from every Indian district, buyer-intent detection, WhatsApp AI bot, CRM with an approval queue, a Justdial-style SEO directory with verified reviews, automatic brand kits and weekly social auto-posts. 15 languages, picked automatically from the visitor's state.
+<br/><sub>Next.js 15 · TypeScript · Postgres (PGlite) · next/og · Cloudflare Tunnel</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-#### 🎥 [KVL Zoom AI](https://github.com/kamaralam1984/Zoom-Ai)
+#### 🎥 KVL Zoom AI <sub>🔒 private</sub>
 Multi-tenant Zoom meeting and webinar automation: verified attendance, rewards wallet, CRM hub, AI briefs and a visual workflow studio.
 <br/><sub>TypeScript · SaaS · Workflow automation</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### 📞 [KVL AI Call](https://github.com/kamaralam1984/KVL-Ai-Advance)
+#### 📞 KVL AI Call <sub>🔒 private</sub>
 AI calling, CRM, telephony and automation platform. Telecom-style control center with isolated tenant workspaces and an auto-dialing engine.
 <br/><sub>Python · AI · Telephony · Multi-tenant CRM</sub>
 
@@ -113,14 +123,14 @@ AI calling, CRM, telephony and automation platform. Telecom-style control center
 <tr>
 <td valign="top">
 
-#### 🌐 [KVL Live Translator](https://github.com/kamaralam1984/KVL-Live-Translator)
+#### 🌐 KVL Live Translator <sub>🔒 private</sub>
 Real-time meeting assistant. It transcribes English speech, translates it into Hindi or Hinglish, and drafts English replies.
 <br/><sub>Electron · React · TypeScript · Tailwind</sub>
 
 </td>
 <td valign="top">
 
-#### 🎬 [Vid YT](https://github.com/kamaralam1984/Vidyt-Final)
+#### 🎬 [Vid YT](https://vidyt.com)
 AI-powered video analysis that scores and predicts the viral potential of social media videos.
 <br/><sub>Next.js · Python AI services · MongoDB · Redis</sub>
 
@@ -129,14 +139,14 @@ AI-powered video analysis that scores and predicts the viral potential of social
 <tr>
 <td valign="top">
 
-#### 🔍 [KMR AI](https://github.com/kamaralam1984/KMR-AI-tech)
+#### 🔍 KMR AI <sub>🔒 private</sub>
 Scans websites, explains real issues with evidence and proposes fixes on isolated branches. Changes are verified only after they are explicitly approved.
 <br/><sub>Python · AI agents · Safe-by-design workflow</sub>
 
 </td>
 <td valign="top">
 
-#### 🍽️ [Restro OS](https://github.com/kamaralam1984/Restro)
+#### 🍽️ [Restro OS](https://restro.kvlbusinesssolutions.com)
 Multi-tenant restaurant management SaaS covering orders, tables, billing and staff, with each restaurant isolated in its own tenant.
 <br/><sub>Next.js 14 · Node.js / Express · MongoDB</sub>
 
@@ -145,14 +155,14 @@ Multi-tenant restaurant management SaaS covering orders, tables, billing and sta
 <tr>
 <td valign="top">
 
-#### 🛡️ [KVL Track](https://github.com/kamaralam1984/GRAVITY)
+#### 🛡️ [KVL Track](https://kvltrack.kvlbusinesssolutions.com)
 Family-safety platform: live location on a map, SOS with GPS, geofences, family chat, plus parent, child and admin dashboards.
 <br/><sub>Next.js 14 · FastAPI · Flutter · WebSockets · Leaflet</sub>
 
 </td>
 <td valign="top">
 
-#### 🖥️ [KVL Hosting Panel](https://github.com/kamaralam1984/KVL-C-Penal)
+#### 🖥️ [KVL Hosting Panel](https://launcher-demo.kvlbusinesssolutions.com)
 Hosting control panel used to launch websites, Docker apps and databases, monitor servers and manage customers.
 <br/><sub>FastAPI · Next.js · Docker · Agents</sub>
 

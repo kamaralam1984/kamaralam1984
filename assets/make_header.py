@@ -22,7 +22,7 @@ TAGLINES = [
 ]
 SITES = ["kvlbusinesssolutions.com", "kvltrack", "gravitypro", "vidyt.com", "aapkaplot.com", "growthos", "superai",
          "crm · Maxness", "restro", "school", "jewellery ERP demo", "naazcreation", "ai · Piyu", "bodytracker",
-         "launcher-demo", "builder-demo", "wp-demo", "kamaralam"]
+         "launcher-demo", "builder-demo", "wp-demo", "kamaralam", "leads · LeadSaathi"]
 
 PAL = {
     "dark": dict(bg1="#0B0F1A", bg2="#131A2B", g1="#F5D27A", g2="#D4A853", shine="#FFF4CF", glow="#D4A853", grid="#FFFFFF",
@@ -244,13 +244,13 @@ def aistack(p):
 # ── showcase button (one local image instead of a remote badge) ───────────────
 def button(p):
     ink, sub = ("#141824", "#3A2A08") if p is PAL["dark"] else ("#FFFFFF", "#FFF4D6")
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="52" viewBox="0 0 520 52" role="img" aria-label="View live projects showcase: 18 live AI and SaaS sites, 5 themes">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="520" height="52" viewBox="0 0 520 52" role="img" aria-label="View live projects showcase: 19 live AI and SaaS sites, 5 themes">
   <defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse">
     <stop offset="0" stop-color="{p["g2"]}"/><stop offset=".45" stop-color="{p["g1"]}"/><stop offset=".5" stop-color="{p["shine"]}"/><stop offset=".55" stop-color="{p["g1"]}"/><stop offset="1" stop-color="{p["g2"]}"/>
     <animateTransform attributeName="gradientTransform" type="translate" values="-520 0;520 0" dur="3.5s" repeatCount="indefinite"/></linearGradient></defs>
   <rect x="1" y="1" width="518" height="50" rx="25" fill="url(#gb)"/>
   <text x="260" y="22" text-anchor="middle" font-family="{FONT}" font-weight="800" font-size="15" letter-spacing="1.5" fill="{ink}">🚀 VIEW LIVE PROJECTS SHOWCASE</text>
-  <text x="260" y="40" text-anchor="middle" font-family="{MONO}" font-weight="600" font-size="12" fill="{sub}">18 live AI &amp; SaaS sites · 5 themes</text>
+  <text x="260" y="40" text-anchor="middle" font-family="{MONO}" font-weight="600" font-size="12" fill="{sub}">19 live AI &amp; SaaS sites · 5 themes</text>
 </svg>
 '''
 
